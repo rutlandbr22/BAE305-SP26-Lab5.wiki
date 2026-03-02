@@ -1,1 +1,121 @@
 Welcome to the BAE305-SP26-Lab5 wiki!
+# Laboratory 5 - 
+
+* Brandon Rutland
+* Tom Beresnyak
+
+# Introduction
+The purpose of this laboratory exercise was to investigate the behavior of diodes, LEDs, and bipolar junction transistors (BJTs) when used as switching and current-control devices. The TIP31C transistor was used throughout the experiment to control current flow through an LED and a DC motor under several operating conditions.
+
+## Objectives:
+
+* Measure voltage drops and current flow in circuits using LEDs and BJTs.
+
+* Compare direct switching versus transistor switching.
+
+* Analyze transistor operation in linear and saturation regions.
+
+* Observe how base current controls collector current and output device behavior (LED brightness and motor speed).
+
+# Material
+* 333 Ohm resistor 
+* SparkFun Inventor's Kit
+>* RedBoard
+>* Photoresistor
+>* One LED (any color)
+>* 10k Ohm potentiometer
+>* 10k resistor
+
+# Methods
+## Equipment
+* Oscilloscope
+* Computer with Arduino IDE
+
+## Tasks
+* Upload a program code that successfully blinks an LED on your Arduino RedBoard.
+* Convert analog inputs to digital signals.
+* Familiarize yourself with the concept of pulse width modulation.
+
+## Procedures
+**Part 1 - Blinking an LED**
+1. Assemble the RedBoard and breadboard onto the SparkFun base.
+2. Connect the RedBoard to a computer with Arduino IDE and start the software.
+>* Select the board "Arduino UNO" by going to Tools -> Board -> Arduino Uno.
+3. Open the "Blink" program and download it
+>* The program can be found by going to Files -> Examples -> Basics -> Blink.
+<img width="826" height="376" alt="image" src="https://github.com/user-attachments/assets/440ffa69-9932-474f-b265-7b11ffb4b07e" />
+
+>Code 1: The _Blink_ program in Arduino IDE.
+
+4. Answer the following questions:
+* What is the program doing?
+* What are the major sections of this program and their purpose?
+5. Connect a 330 Ohm resistor and LED in series to pin 13 on your RedBoard.
+<img width="325" height="400" alt="image" src="https://github.com/user-attachments/assets/d426d1ef-fb06-4bcd-ac95-4d06c5b5e74e" />
+
+>Image 1: First Circuit built.
+
+
+>* Don't forget to connect the circuit to ground.
+
+**Part 2 - Controlling an LED with a Potentiometer**
+1. Open the sample program "Analog Read Serial" and run it on the Arduino.
+>* GO to Examples -> Basics -> AnalogReadSerial.
+2. Keep the previous circuit together. Connect the potentiometer to power (5V and Ground). Insert the variable resistance pin into the A0 on your RedBoard.
+* The program should be operating using the "serial monitor" with the Baud Rate at 9600bps.
+>* To find the serial monitor, go to Tools -> Serial Monitor.
+3. Include the code to control the LED and set the Blinking time to the value that is read from the potentiometer.
+<img width="1018" height="465" alt="image" src="https://github.com/user-attachments/assets/00ac680c-25a0-4f95-9528-481dfcb77345" />
+
+> Code 2: The _Blink_ code and _AnalogReadSerial_ example edited together read values from the potentiometer.
+
+**Part 3 - Controlling an LED with a Photoresistor**
+1. Use the program from **Part 2**, replacing the photoresistor with a 10k Ohms resistor.
+* 5V pin to photoresistor
+* Ground to the resistor
+* A0 to the node between them
+>* Analog input should be connected between the photodetector and the resistor.
+2. Test different objects that will block light from the photoresistor.
+>* What are the minimum and maximum analog values that are detected in this circuit?
+3. Use the following code with an "if else statement" to turn on the LED only when the photoresistor senses a low brightness. (should work as an automatic nightlight)
+<img width="550" height="637" alt="image" src="https://github.com/user-attachments/assets/73929358-b9a4-4e46-864c-6ad9dc26f347" />
+
+> Code 3: _if else statement_ used to turn the light on and off depending on the light level
+
+**Part 4 - LED dimmer using PWM**
+1. Using the circuit from **Part 2**, change the LED pin to one that is PWM capable.
+2. Reading the voltage from the potentiometer, map the voltage values.
+* Change the mapped values from 0 to 1023, to display values between o to 255 using the function _map(value, fromLow, fromHigh, toLow, toHigh)_.
+*Write these values out using _analogWrite(pin, mappedvalue)_.
+<img width="772" height="442" alt="image" src="https://github.com/user-attachments/assets/602fe13d-2ac9-46b4-b523-302e355f0682" />
+
+> Code 4: Using the _map_ and _analogWrite_ functions within the code.
+
+# Results & Discussion
+**Part 1 - Blinking an LED**
+* The _Blink_ program causes a blue light on the RedBoard to blink every second. Within the program, there are three major sections. The Initialization, Setup, and Loop. For this program, the initialization does not do anything. The setup sets up the basics for the program to run, mainly making the digital pin "LED_BUILTIN" on the board an output, which will be the blinking light. Finally, the loop runs over and over again after the setup has been completed. In this program, it is told to turn the LED on (to high), wait one second, turn it off (to low), wait one second, and then repeat.
+*Discussion Question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions)
+until the LED just stops blinking—that is, until the light is still blinking but appears to stay constantly.
+> The value of the delay is now about 10-11 ms. This is 1/100 of what it was originally (1000ms). The delay must be this low so that the LED light looks as if it is constantly on; this is called persistence of vision. A professional field this principle plays a great role in is motion pictures or films. This is because the eye has a rendering of images at 1/16th of a second. Being about this threshold causes the LED to appear as if it is blinking. However, being below it makes the LED appear as if it is constantly on. By exploiting this princiciple the eyes and brain are tricked into thinking a string of pictures is one fluid, continuous motion rather than a rapid succession of still images.
+
+**Part 2 - Controlling an LED with a Potentiometer**
+*Discussion Question 2: What is the difference between an analog and a digital signal? List a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states that can be conveyed by a digital signal? What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the blinking time?
+> A. An analog signal can be continuous and can take a value anywhere between the max and minimum range that the circuit/device is set to. A digital signal is discrete and step-based, usually being binary with LOW(0) and HIGH(1). 
+
+> B. A few real world exampled of analog signals are temperature sensors, microphones, and older radio signals. Two states that can be conveyed by a digital signal are the binary values for LOW(0) and HIGH(1). 
+
+> C. As we change the potentiometer, the Serial Monitor Refresh Rate would change based on the loop in the circuit. Turning the potentiometer to the left would turn up the refresh rate, while turning it to the right would decrease the refresh rate. 
+
+**Part 3 - Controlling an LED with a Photoresistor**
+*Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object
+blocking the light, does the LED turn off immediately? Why?
+> The LED does turn on immediately after blocking the light. When the object is removed from blocking the light, the LED turns off immediately. This happens because the threshold set for turning the LED off and back on is set to the values that the photoresistor is reading. When the value crosses a certain number (up or down) the LED is allowed to change from its initial signal, allowing for the light to turn on and off given the photoresistors environment. 
+
+**Part 4 - LED Dimmer using PWM**
+*Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED
+brightness when you turn the knob of the potentiometer.
+> When the brightness of the LED goes up, the duty cycle increases ON-time percentage due to the inputs on the PWM controller. The ON-time decreases due to the power applied to the circuit. 
+
+
+# Conclusion
+Overall, this lab was extremely beneficial in helping us better our understanding of the photoresistor and potentiometer. The photoresistor being read by our program to change the brightness of the light using the components connected to the RedBoard was a great way to see how the circuit related to its parts. Finding real world applications of things discussed in the lab, such as the refresh rate, was an interesting topic. The correlation between the light flashing speed, frame rate, and persistence of vision used in film is fascinating. Learning how microcontrollers, such as the potentiometer, change the outcome of a circuit will be something that is greatly beneficial to future labs and projects.
