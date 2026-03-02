@@ -21,19 +21,18 @@ During the lab, multiple circuits were built on a breadboard using resistors, sw
 
 The results showed that transistor switching allows higher current devices to be controlled using small control currents. The transistor behaved near saturation when fully turned on and operated in an active region when current control was required.
 
-# Material
-* 333 Ohm resistor 
-* SparkFun Inventor's Kit
->* RedBoard
->* Photoresistor
->* One LED (any color)
->* 10k Ohm potentiometer
->* 10k resistor
+# Methods/Tests
+## Equipment Used
 
-# Methods
-## Equipment
-* Oscilloscope
-* Computer with Arduino IDE
+* Digital Multimeter (Fluke)
+* DC Power Supply (~5V measured)
+* TIP31C NPN Transistor
+* LED
+* DC Motor
+* Sliding Switch
+* Potentiometer (1kΩ)
+* Resistors: 270Ω, 1kΩ, 2.2kΩ
+* Breadboard and jumper wires
 
 ## Tasks
 * Upload a program code that successfully blinks an LED on your Arduino RedBoard.
