@@ -23,7 +23,6 @@ The results showed that transistor switching allows higher current devices to be
 
 # Methods/Tests
 ## Equipment Used
-
 * Digital Multimeter (Fluke)
 * DC Power Supply (~5V measured)
 * TIP31C NPN Transistor
