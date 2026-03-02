@@ -34,20 +34,45 @@ The results showed that transistor switching allows higher current devices to be
 * Breadboard and jumper wires
 
 ## Tasks
-* Upload a program code that successfully blinks an LED on your Arduino RedBoard.
-* Convert analog inputs to digital signals.
-* Familiarize yourself with the concept of pulse width modulation.
+* Build several simple circuits using semiconductors.
+* To learn about the operation of a transistor.
 
 ## Procedures
-**Part 1 - Blinking an LED**
-1. Assemble the RedBoard and breadboard onto the SparkFun base.
-2. Connect the RedBoard to a computer with Arduino IDE and start the software.
->* Select the board "Arduino UNO" by going to Tools -> Board -> Arduino Uno.
-3. Open the "Blink" program and download it
->* The program can be found by going to Files -> Examples -> Basics -> Blink.
-<img width="826" height="376" alt="image" src="https://github.com/user-attachments/assets/440ffa69-9932-474f-b265-7b11ffb4b07e" />
+**Part 1-LED Driving Circuits**
+1. Measure the resistor values for the resistors you will use in your circuits.
+2. Build the circuit in Figure 3 and measure the voltages at each test point. Complete Table 3. Use the voltage values to calculate the current through R1 using Ohm’s Law.
+* a. Do not use the voltage drop across the LED in Ohm’s Law. You must use a component with a known resistance to calculate current.
+> * Table 1:
+<img width="195" height="60" alt="Screenshot 2026-03-02 183841" src="https://github.com/user-attachments/assets/4afc66fa-8914-4aa2-861f-c6d1f9c48a3f" />
 
->Code 1: The _Blink_ program in Arduino IDE.
+* b. Measure the voltages at each point with respect to ground (T4). To make sure you don’t include any small voltage drops, attach your black (COMMON) multimeter probe at a point closest to the switch terminal.
+
+> * Figure 3:
+<img width="206" height="243" alt="Screenshot 2026-03-02 184110" src="https://github.com/user-attachments/assets/def304e3-ab05-4f43-ae3e-4d7e0b09005a" />
+
+> * Table 2:
+<img width="258" height="60" alt="Screenshot 2026-03-02 184443" src="https://github.com/user-attachments/assets/994c50d8-bcca-4410-97de-cb0fe8a6862d" />
+
+* c. Calculate the Voltage Across Values from the measured voltages with respect to ground.
+* d. T1 should be 5V but will likely deviate slightly because of small voltage drops. Just make sure to measure as close to the resistor terminal as possible and record the value for use in calculations.
+
+> * Table 3: 
+<img width="250" height="107" alt="Screenshot 2026-03-02 175907" src="https://github.com/user-attachments/assets/bc2a5e08-65df-4051-91b3-2c7e5769eded" />
+
+3. Build the circuit in Figure 4 and measure the voltages at each test point. Connect point T7 to the 5VDC output and T1 to the main output. Complete Table 3. Use the voltage values to calculate the currents through the various resistors
+
+> * Figure 4:
+<img width="256" height="285" alt="Screenshot 2026-03-02 184916" src="https://github.com/user-attachments/assets/31ce6472-9642-4ecb-93fd-bbfa7db1d9e4" />
+
+a. Do not use the voltage drop across the LED or the transistor in Ohm’s Law. You must use a component with a known resistance to calculate current.
+b. Measure the voltages at each point with respect to ground (T4). 
+c. Calculate the Voltage Across Values from the measured voltages with respect to ground. 
+d. T1 and T7 should be 5V but will likely deviate slightly because of small voltage drops. 
+
+> * Table 4: 
+
+
+
 
 4. Answer the following questions:
 * What is the program doing?
@@ -120,4 +145,6 @@ brightness when you turn the knob of the potentiometer.
 
 
 # Conclusion
-Overall, this lab was extremely beneficial in helping us better our understanding of the photoresistor and potentiometer. The photoresistor being read by our program to change the brightness of the light using the components connected to the RedBoard was a great way to see how the circuit related to its parts. Finding real world applications of things discussed in the lab, such as the refresh rate, was an interesting topic. The correlation between the light flashing speed, frame rate, and persistence of vision used in film is fascinating. Learning how microcontrollers, such as the potentiometer, change the outcome of a circuit will be something that is greatly beneficial to future labs and projects.
+This laboratory exercise reinforced the practical use of BJTs as switching devices and current controllers. The TIP31C transistor successfully controlled both LED brightness and motor speed by varying base current. Measurements confirmed expected transistor behavior in active and saturation regions, with VCE decreasing significantly when fully turned on.
+
+From an engineering perspective, this lab demonstrated how small control signals can regulate larger power devices, which is fundamental in embedded systems, automation, and biosystems process control applications.
