@@ -1,8 +1,11 @@
 Welcome to the BAE305-SP26-Lab5 wiki!
 # Laboratory 5 -  Switch and Control: Transistors
+* Course: BAE 305 – DC/Microelectronics
 
 * Brandon Rutland
 * Tom Beresnyak
+
+* Date Submitted: 03/02/2026
 
 # Introduction
 The purpose of this laboratory exercise was to investigate the behavior of diodes, LEDs, and bipolar junction transistors (BJTs) when used as switching and current-control devices. The TIP31C transistor was used throughout the experiment to control current flow through an LED and a DC motor under several operating conditions.
