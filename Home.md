@@ -52,6 +52,7 @@ Voltage measurements were taken relative to ground (T4) according to lab instruc
 
 <img width="102" height="67" alt="Screenshot 2026-03-02 192220" src="https://github.com/user-attachments/assets/d62df068-9399-4a08-afd9-0ee92f34e69e" />
 
+
 ## Procedures
 **Part 1-LED Driving Circuits**
 1. Measure the resistor values for the resistors you will use in your circuits.
