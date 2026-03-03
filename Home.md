@@ -130,7 +130,7 @@ Discussion Question 4: How much current is going through the motor in the Fast s
 
 ### Graphs
 
-* Part 4:
+## Part 4:
 > * Graph 1: IC vs. V
 <img width="457" height="282" alt="Screenshot 2026-03-02 193854" src="https://github.com/user-attachments/assets/83ab9677-70f4-4583-afa4-0a62dab760eb" />
 
@@ -143,7 +143,7 @@ Discussion Question 4: How much current is going through the motor in the Fast s
 > * Graph 4: Current Gain vs. Voltage
 <img width="476" height="277" alt="Screenshot 2026-03-02 194023" src="https://github.com/user-attachments/assets/dcdfcdaf-bb89-46c5-9afa-ef63bc6d6f70" />
 
-* Part 5:
+## Part 5:
 > * Graph 5: IC vs. V
 <img width="460" height="277" alt="Screenshot 2026-03-02 194358" src="https://github.com/user-attachments/assets/d1a76711-9746-486a-a874-050e4c1ca465" />
 
