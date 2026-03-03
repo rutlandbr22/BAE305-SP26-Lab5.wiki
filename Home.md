@@ -125,6 +125,39 @@ Discussion Question 3: What is the voltage drop (VCE) across the transistor (Q1)
 Discussion Question 4: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required?
 
 # Results & Discussion
+
+## Results 
+
+### Graphs
+
+* Part 4:
+> * Graph 1: IC vs. V
+<img width="457" height="282" alt="Screenshot 2026-03-02 193854" src="https://github.com/user-attachments/assets/83ab9677-70f4-4583-afa4-0a62dab760eb" />
+
+> * Graph 2: IB vs. V
+<img width="462" height="278" alt="Screenshot 2026-03-02 193933" src="https://github.com/user-attachments/assets/cda4f2f9-ccc4-4353-b092-5c0ac19335df" />
+
+> * Graph 3: VCE vs. T6
+<img width="462" height="282" alt="Screenshot 2026-03-02 194001" src="https://github.com/user-attachments/assets/4e52e5bb-7791-4e30-89a3-6140a327f7da" />
+
+> * Graph 4: Current Gain vs. Voltage
+<img width="476" height="277" alt="Screenshot 2026-03-02 194023" src="https://github.com/user-attachments/assets/dcdfcdaf-bb89-46c5-9afa-ef63bc6d6f70" />
+
+* Part 5:
+> * Graph 5: IC vs. V
+<img width="460" height="277" alt="Screenshot 2026-03-02 194358" src="https://github.com/user-attachments/assets/d1a76711-9746-486a-a874-050e4c1ca465" />
+
+> * Graph 6: IB vs. V
+<img width="457" height="283" alt="Screenshot 2026-03-02 194505" src="https://github.com/user-attachments/assets/11bd0c38-1239-4d73-923a-78270809b7ff" />
+
+> * Graph 7: VCE vs. T6
+<img width="462" height="278" alt="Screenshot 2026-03-02 194528" src="https://github.com/user-attachments/assets/3499a8ea-4b4c-46e2-a64c-06fe7d9344df" />
+
+> * Graph 8: Current Gain vs. Voltage
+<img width="458" height="277" alt="Screenshot 2026-03-02 194546" src="https://github.com/user-attachments/assets/50bfd527-8cdd-4426-845f-f44799333b16" />
+
+
+## Discussion
 **Part 1-LED Driving Circuits**
 * Discussion Question 1 (Part 1 – Circuit 1 vs Circuit 2) 
 > * How does the current through the LED compare between circuits 1 and 2?
