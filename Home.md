@@ -37,112 +37,118 @@ The results showed that transistor switching allows higher current devices to be
 * Build several simple circuits using semiconductors.
 * To learn about the operation of a transistor.
 
+## Circuit Construction
+
+The following circuits were assembled:
+1. LED directly controlled by switch.
+2. LED controlled by transistor (fixed current).
+3. LED controlled by transistor using potentiometer.
+4. Motor controlled by transistor using potentiometer.
+
+Voltage measurements were taken relative to ground (T4) according to lab instructions. Currents were calculated using Ohm’s Law:
+
+<img width="102" height="67" alt="Screenshot 2026-03-02 192220" src="https://github.com/user-attachments/assets/d62df068-9399-4a08-afd9-0ee92f34e69e" />
+
 ## Procedures
 **Part 1-LED Driving Circuits**
 1. Measure the resistor values for the resistors you will use in your circuits.
 2. Build the circuit in Figure 3 and measure the voltages at each test point. Complete Table 3. Use the voltage values to calculate the current through R1 using Ohm’s Law.
 * a. Do not use the voltage drop across the LED in Ohm’s Law. You must use a component with a known resistance to calculate current.
-> * Table 1:
+> * Table 1: Real values of the resistors
 <img width="195" height="60" alt="Screenshot 2026-03-02 183841" src="https://github.com/user-attachments/assets/4afc66fa-8914-4aa2-861f-c6d1f9c48a3f" />
 
 * b. Measure the voltages at each point with respect to ground (T4). To make sure you don’t include any small voltage drops, attach your black (COMMON) multimeter probe at a point closest to the switch terminal.
 
-> * Figure 3:
+> * Figure 3: An LED directly connected to a switch
 <img width="206" height="243" alt="Screenshot 2026-03-02 184110" src="https://github.com/user-attachments/assets/def304e3-ab05-4f43-ae3e-4d7e0b09005a" />
 
-> * Table 2:
+> * Table 2: Voltage with respect to ground
 <img width="258" height="60" alt="Screenshot 2026-03-02 184443" src="https://github.com/user-attachments/assets/994c50d8-bcca-4410-97de-cb0fe8a6862d" />
 
 * c. Calculate the Voltage Across Values from the measured voltages with respect to ground.
 * d. T1 should be 5V but will likely deviate slightly because of small voltage drops. Just make sure to measure as close to the resistor terminal as possible and record the value for use in calculations.
 
-> * Table 3: 
+> * Table 3: Measurements in a Circuit with an LED directly connected to a switch
 <img width="250" height="107" alt="Screenshot 2026-03-02 175907" src="https://github.com/user-attachments/assets/bc2a5e08-65df-4051-91b3-2c7e5769eded" />
 
-3. Build the circuit in Figure 4 and measure the voltages at each test point. Connect point T7 to the 5VDC output and T1 to the main output. Complete Table 3. Use the voltage values to calculate the currents through the various resistors
+3. Build the circuit in Figure 4 and measure the voltages at each test point. Connect point T7 to the 5VDC output and T1 to the main output. Complete Table 4. Use the voltage values to calculate the currents through the various resistors
 
-> * Figure 4:
+> * Figure 4: LED driven by a transistor with a fiixed current
 <img width="256" height="285" alt="Screenshot 2026-03-02 184916" src="https://github.com/user-attachments/assets/31ce6472-9642-4ecb-93fd-bbfa7db1d9e4" />
 
-a. Do not use the voltage drop across the LED or the transistor in Ohm’s Law. You must use a component with a known resistance to calculate current.
-b. Measure the voltages at each point with respect to ground (T4). 
-c. Calculate the Voltage Across Values from the measured voltages with respect to ground. 
-d. T1 and T7 should be 5V but will likely deviate slightly because of small voltage drops. 
+* a. Do not use the voltage drop across the LED or the transistor in Ohm’s Law. You must use a component with a known resistance to calculate current.
+* b. Measure the voltages at each point with respect to ground (T4). 
+* c. Calculate the Voltage Across Values from the measured voltages with respect to ground. 
+* d. T1 and T7 should be 5V but will likely deviate slightly because of small voltage drops. 
 
-> * Table 4: 
+> * Table 4: Measurements on a circuit with an LED Connected Through a Transistor
+<img width="300" height="155" alt="Screenshot 2026-03-02 175939" src="https://github.com/user-attachments/assets/4f5714c6-cec6-41d9-8965-b70da6b18357" />
 
-
-
-
-4. Answer the following questions:
-* What is the program doing?
-* What are the major sections of this program and their purpose?
-5. Connect a 330 Ohm resistor and LED in series to pin 13 on your RedBoard.
-<img width="325" height="400" alt="image" src="https://github.com/user-attachments/assets/d426d1ef-fb06-4bcd-ac95-4d06c5b5e74e" />
-
->Image 1: First Circuit built.
+* e. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on?
+Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
 
 
->* Don't forget to connect the circuit to ground.
+4. Build the circuit shown in Figure 5 and measure the voltages at each test point. Complete Table 4. Use the voltage values to calculate the currents through various components. 
 
-**Part 2 - Controlling an LED with a Potentiometer**
-1. Open the sample program "Analog Read Serial" and run it on the Arduino.
->* GO to Examples -> Basics -> AnalogReadSerial.
-2. Keep the previous circuit together. Connect the potentiometer to power (5V and Ground). Insert the variable resistance pin into the A0 on your RedBoard.
-* The program should be operating using the "serial monitor" with the Baud Rate at 9600bps.
->* To find the serial monitor, go to Tools -> Serial Monitor.
-3. Include the code to control the LED and set the Blinking time to the value that is read from the potentiometer.
-<img width="1018" height="465" alt="image" src="https://github.com/user-attachments/assets/00ac680c-25a0-4f95-9528-481dfcb77345" />
+> * Figure 5: Controlling LED Current Using a Transistor
+<img width="256" height="285" alt="Screenshot 2026-03-02 184916" src="https://github.com/user-attachments/assets/7ebc9fe3-02c0-4972-860c-f72b28c661cb" />
 
-> Code 2: The _Blink_ code and _AnalogReadSerial_ example edited together read values from the potentiometer.
+* a. Take the Dim LED measurements at the lowest voltage level (T6) from the 1k Potentiometer (R3) at which the LED is just barely visible. Take the Bright LED measurements at the lowest voltage level at which the LED has just reached its full brightness. 
+* b. LED Brightness is determined by current. Hook a multimeter up to T2. If the voltage at T2 is not changing, the brightness is not changing. This can help you identify the minimum and maximum brightness points.
+* c. Use the potentiometer to change the voltage at T6. Pick 2 different values (between the voltages recorded for the Bright LED and Dim LED levels) to record the measurements from Table 4. You may share multimeters with other groups to complete the measurements faster.
+* d. Remember to calculate the Voltage Across Values from the measured voltages with respect to ground. 
+* e. In your lab report, create 4 graphs (I-V curve-like) showing IB, IC, Gain, and VCE vs. VT6 (Voltage at T6)
 
-**Part 3 - Controlling an LED with a Photoresistor**
-1. Use the program from **Part 2**, replacing the photoresistor with a 10k Ohms resistor.
-* 5V pin to photoresistor
-* Ground to the resistor
-* A0 to the node between them
->* Analog input should be connected between the photodetector and the resistor.
-2. Test different objects that will block light from the photoresistor.
->* What are the minimum and maximum analog values that are detected in this circuit?
-3. Use the following code with an "if else statement" to turn on the LED only when the photoresistor senses a low brightness. (should work as an automatic nightlight)
-<img width="550" height="637" alt="image" src="https://github.com/user-attachments/assets/73929358-b9a4-4e46-864c-6ad9dc26f347" />
+> * Table 5: Controlling LED Current using a Transistor
+<img width="503" height="153" alt="Screenshot 2026-03-02 181421" src="https://github.com/user-attachments/assets/face6a85-aa01-4c8b-9c70-d4f72cf3056b" />
 
-> Code 3: _if else statement_ used to turn the light on and off depending on the light level
+**Part 2-Motor Driving Circuit**
+5. Build the circuit shown in Figure 6 (remember to switch R1) and measure the voltages at each test point. Complete Table 5. Use the voltage values to calculate the currents through various components.
+* a. Take the Slow Motor measurements at the lowest voltage level (T6) from the 1k Potentiometer (R3) at which the motor is just barely starting to move. Take the Fast Motor measurements at the lowest voltage level at which the motor appears to just reach its full speed.
 
-**Part 4 - LED dimmer using PWM**
-1. Using the circuit from **Part 2**, change the LED pin to one that is PWM capable.
-2. Reading the voltage from the potentiometer, map the voltage values.
-* Change the mapped values from 0 to 1023, to display values between o to 255 using the function _map(value, fromLow, fromHigh, toLow, toHigh)_.
-*Write these values out using _analogWrite(pin, mappedvalue)_.
-<img width="772" height="442" alt="image" src="https://github.com/user-attachments/assets/602fe13d-2ac9-46b4-b523-302e355f0682" />
+> * Figure 6: Controlling Motor Current and Speed using a Transistor
+<img width="292" height="240" alt="Screenshot 2026-03-02 190401" src="https://github.com/user-attachments/assets/0789baa5-510d-4500-94e4-1d1fe15eb876" />
 
-> Code 4: Using the _map_ and _analogWrite_ functions within the code.
+* b. The motor’s speed is related to the current. Hook a multimeter up to T2. If the voltage at T2 is not changing, the speed is not changing. This can help you identify the minimum and maximum speed points.
+
+> * Table 6: Controlling Motor Current and Speed using a Transistor
+<img width="807" height="247" alt="Screenshot 2026-03-02 190611" src="https://github.com/user-attachments/assets/dfcadab8-d8df-4a19-a337-7a41d517b281" />
+
+* c. Use the potentiometer to change the voltage at T6. Pick 2 different values (between the voltages recorded for the Slow Motor and Fast Motor levels) to record the measurements from Table 5. You may share multimeters with another group to complete the measurements.
+* d. Remember to calculate the Voltage Across Values from the measured voltages with respect to ground. 
+* e. In your lab report, create 4 graphs (I-V curve-like) showing IB, IC, Gain, and VCE vs. VT6 (Voltage at T6).
+
+Discussion Question 3: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
+Discussion Question 4: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required?
 
 # Results & Discussion
-**Part 1 - Blinking an LED**
-* The _Blink_ program causes a blue light on the RedBoard to blink every second. Within the program, there are three major sections. The Initialization, Setup, and Loop. For this program, the initialization does not do anything. The setup sets up the basics for the program to run, mainly making the digital pin "LED_BUILTIN" on the board an output, which will be the blinking light. Finally, the loop runs over and over again after the setup has been completed. In this program, it is told to turn the LED on (to high), wait one second, turn it off (to low), wait one second, and then repeat.
-*Discussion Question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions)
-until the LED just stops blinking—that is, until the light is still blinking but appears to stay constantly.
-> The value of the delay is now about 10-11 ms. This is 1/100 of what it was originally (1000ms). The delay must be this low so that the LED light looks as if it is constantly on; this is called persistence of vision. A professional field this principle plays a great role in is motion pictures or films. This is because the eye has a rendering of images at 1/16th of a second. Being about this threshold causes the LED to appear as if it is blinking. However, being below it makes the LED appear as if it is constantly on. By exploiting this princiciple the eyes and brain are tricked into thinking a string of pictures is one fluid, continuous motion rather than a rapid succession of still images.
+**Part 1-LED Driving Circuits**
+*Discussion Question 1 (Part 1 – Circuit 1 vs Circuit 2) 
+How does the current through the LED compare between circuits 1 and 2?
 
-**Part 2 - Controlling an LED with a Potentiometer**
-*Discussion Question 2: What is the difference between an analog and a digital signal? List a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states that can be conveyed by a digital signal? What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the blinking time?
-> A. An analog signal can be continuous and can take a value anywhere between the max and minimum range that the circuit/device is set to. A digital signal is discrete and step-based, usually being binary with LOW(0) and HIGH(1). 
+The current through the LED was approximately the same in both circuits. In Circuit 1 (direct switch control), the LED current was calculated to be about 18.6 mA, while in Circuit 2 (transistor-controlled), the LED collector current was also approximately 18.6 mA.
 
-> B. A few real world exampled of analog signals are temperature sensors, microphones, and older radio signals. Two states that can be conveyed by a digital signal are the binary values for LOW(0) and HIGH(1). 
+This indicates that when the transistor is operating in saturation, it behaves similarly to a closed mechanical switch with very low resistance. The transistor allows the same current to flow through the LED while requiring only a small base current for control.
 
-> C. As we change the potentiometer, the Serial Monitor Refresh Rate would change based on the loop in the circuit. Turning the potentiometer to the left would turn up the refresh rate, while turning it to the right would decrease the refresh rate. 
+*Discussion Question 2 (Part 1 – Transistor Saturation)
+How does your measured VCE compare to the datasheet value? Do you think the transistor is operating in saturation?
 
-**Part 3 - Controlling an LED with a Photoresistor**
-*Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object
-blocking the light, does the LED turn off immediately? Why?
-> The LED does turn on immediately after blocking the light. When the object is removed from blocking the light, the LED turns off immediately. This happens because the threshold set for turning the LED off and back on is set to the values that the photoresistor is reading. When the value crosses a certain number (up or down) the LED is allowed to change from its initial signal, allowing for the light to turn on and off given the photoresistors environment. 
+The measured collector-emitter voltage drop was:
 
-**Part 4 - LED Dimmer using PWM**
-*Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED
-brightness when you turn the knob of the potentiometer.
-> When the brightness of the LED goes up, the duty cycle increases ON-time percentage due to the inputs on the PWM controller. The ON-time decreases due to the power applied to the circuit. 
+𝑉(CE) ≈ 0.015V
 
+According to the TIP31C datasheet, the maximum saturation voltage is approximately 1.2 V. The measured value is significantly lower than this maximum rating. This confirms that the transistor is operating in the saturation region when the LED is on. In saturation, the transistor behaves like a closed switch with minimal voltage drop across the collector-emitter terminals.
+
+**Part 2 – Motor Driving Circuit**
+*Discussion Question 3 (Part 2 – Motor Fast Setting)
+What is the voltage drop (VCE) across the transistor when the motor is in the Fast setting? How does this compare with the LED circuit?
+
+When the motor is operating at the fast setting, the transistor’s collector-emitter voltage drop (VCE) remains relatively small, indicating that the transistor is still operating near saturation. However, the voltage drop is typically slightly larger than in the LED circuit because the motor draws a much higher current, causing increased internal voltage loss within the transistor. Compared to the LED circuit, the transistor experiences greater electrical stress due to the higher load current required by the motor.
+
+*Discussion Question 4 (Part 2 – Motor Current vs LED Current)
+How much current is going through the motor in the Fast setting? How does this compare to the LED circuit? Could the switch support the motor directly?
+
+The motor current in the fast setting is significantly higher than the LED current used in Part 1. While the LED circuit operated around 18–20 mA, the motor requires substantially more current to operate at full speed. Since the switch is rated for a maximum of 200 mA at 30 V, directly powering the motor through the switch may exceed the switch’s safe operating limits, especially during startup when motor current spikes occur. Therefore, the transistor switch is required to safely handle the higher current while allowing the low-current switch to control the circuit.
 
 # Conclusion
 This laboratory exercise reinforced the practical use of BJTs as switching devices and current controllers. The TIP31C transistor successfully controlled both LED brightness and motor speed by varying base current. Measurements confirmed expected transistor behavior in active and saturation regions, with VCE decreasing significantly when fully turned on.
