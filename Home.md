@@ -123,15 +123,13 @@ Discussion Question 4: How much current is going through the motor in the Fast s
 
 # Results & Discussion
 **Part 1-LED Driving Circuits**
-*Discussion Question 1 (Part 1 – Circuit 1 vs Circuit 2) 
-How does the current through the LED compare between circuits 1 and 2?
+* Discussion Question 1 (Part 1 – Circuit 1 vs Circuit 2) 
+> * How does the current through the LED compare between circuits 1 and 2?
 
-The current through the LED was approximately the same in both circuits. In Circuit 1 (direct switch control), the LED current was calculated to be about 18.6 mA, while in Circuit 2 (transistor-controlled), the LED collector current was also approximately 18.6 mA.
+The current through the LED was approximately the same in both circuits. In Circuit 1 (direct switch control), the LED current was calculated to be about 18.6 mA, while in Circuit 2 (transistor-controlled), the LED collector current was also approximately 18.6 mA. This indicates that when the transistor is operating in saturation, it behaves similarly to a closed mechanical switch with very low resistance. The transistor allows the same current to flow through the LED while requiring only a small base current for control.
 
-This indicates that when the transistor is operating in saturation, it behaves similarly to a closed mechanical switch with very low resistance. The transistor allows the same current to flow through the LED while requiring only a small base current for control.
-
-*Discussion Question 2 (Part 1 – Transistor Saturation)
-How does your measured VCE compare to the datasheet value? Do you think the transistor is operating in saturation?
+* Discussion Question 2 (Part 1 – Transistor Saturation)
+> * How does your measured VCE compare to the datasheet value? Do you think the transistor is operating in saturation?
 
 The measured collector-emitter voltage drop was:
 
@@ -140,13 +138,13 @@ The measured collector-emitter voltage drop was:
 According to the TIP31C datasheet, the maximum saturation voltage is approximately 1.2 V. The measured value is significantly lower than this maximum rating. This confirms that the transistor is operating in the saturation region when the LED is on. In saturation, the transistor behaves like a closed switch with minimal voltage drop across the collector-emitter terminals.
 
 **Part 2 – Motor Driving Circuit**
-*Discussion Question 3 (Part 2 – Motor Fast Setting)
-What is the voltage drop (VCE) across the transistor when the motor is in the Fast setting? How does this compare with the LED circuit?
+* Discussion Question 3 (Part 2 – Motor Fast Setting)
+> * What is the voltage drop (VCE) across the transistor when the motor is in the Fast setting? How does this compare with the LED circuit?
 
 When the motor is operating at the fast setting, the transistor’s collector-emitter voltage drop (VCE) remains relatively small, indicating that the transistor is still operating near saturation. However, the voltage drop is typically slightly larger than in the LED circuit because the motor draws a much higher current, causing increased internal voltage loss within the transistor. Compared to the LED circuit, the transistor experiences greater electrical stress due to the higher load current required by the motor.
 
-*Discussion Question 4 (Part 2 – Motor Current vs LED Current)
-How much current is going through the motor in the Fast setting? How does this compare to the LED circuit? Could the switch support the motor directly?
+* Discussion Question 4 (Part 2 – Motor Current vs LED Current)
+> * How much current is going through the motor in the Fast setting? How does this compare to the LED circuit? Could the switch support the motor directly?
 
 The motor current in the fast setting is significantly higher than the LED current used in Part 1. While the LED circuit operated around 18–20 mA, the motor requires substantially more current to operate at full speed. Since the switch is rated for a maximum of 200 mA at 30 V, directly powering the motor through the switch may exceed the switch’s safe operating limits, especially during startup when motor current spikes occur. Therefore, the transistor switch is required to safely handle the higher current while allowing the low-current switch to control the circuit.
 
